@@ -54,7 +54,7 @@ export default function Footer() {
           <div className="flex items-center gap-2">
             <a
               href={`mailto:${profile.contact.email}`}
-              aria-label="Email placeholder"
+              aria-label="Email Esubalew Shenkute"
               className="flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-secondary)] transition hover:border-sky-400/40 hover:text-sky-500 dark:hover:text-sky-400"
             >
               <Mail className="h-3.5 w-3.5" />
@@ -63,7 +63,7 @@ export default function Footer() {
               href={profile.contact.githubUrl}
               target="_blank"
               rel="noreferrer"
-              aria-label="GitHub placeholder"
+              aria-label="GitHub profile"
               className="flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-secondary)] transition hover:border-sky-400/40 hover:text-sky-500 dark:hover:text-sky-400"
             >
               <Github className="h-3.5 w-3.5" />
@@ -72,7 +72,7 @@ export default function Footer() {
               href={profile.contact.linkedinUrl}
               target="_blank"
               rel="noreferrer"
-              aria-label="LinkedIn placeholder"
+              aria-label="LinkedIn profile"
               className="flex h-8 w-8 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-secondary)] transition hover:border-sky-400/40 hover:text-sky-500 dark:hover:text-sky-400"
             >
               <Linkedin className="h-3.5 w-3.5" />

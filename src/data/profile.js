@@ -43,22 +43,22 @@ export const profile = {
     },
   ],
 
-  // Editable contact details — update LinkedIn once ready
+  // Contact details (editable anytime)
   contact: {
     email: 'sesuba03@gmail.com',
     isEmailPlaceholder: false,
     githubUrl: 'https://github.com/esubap',
     githubHandle: 'github.com/esubap',
     isGithubPlaceholder: false,
-    linkedinUrl: 'https://linkedin.com/in/your-username',
-    linkedinHandle: 'linkedin.com/in/your-username',
-    isLinkedinPlaceholder: true,
+    linkedinUrl: 'https://linkedin.com/in/esubap',
+    linkedinHandle: 'linkedin.com/in/esubap',
+    isLinkedinPlaceholder: false,
   },
 
   cv: {
     fileUrl: '/cv/Esubalew-Shenkute-CV.html',
     downloadFilename: 'Esubalew-Shenkute-CV.html',
-    lastUpdatedNote: 'Print-ready CV template — update your university name & LinkedIn before sharing',
+    lastUpdatedNote: 'Print-ready HTML CV — open and print/save as PDF anytime',
   },
 
   navLinks: [

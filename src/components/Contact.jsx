@@ -129,11 +129,8 @@ export default function Contact() {
                 Contact Channels
               </p>
               <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
-                {profile.availabilityNote}. Replace the placeholder links below directly inside{' '}
-                <span className="font-mono text-sky-600 dark:text-sky-400">
-                  src/data/profile.js
-                </span>
-                .
+                {profile.availabilityNote}. Feel free to reach out directly through any of the
+                channels below.
               </p>
 
               <div className="mt-5 space-y-3">
@@ -346,8 +343,8 @@ export default function Contact() {
                 </p>
                 <p className="mt-1 leading-relaxed text-[var(--text-secondary)]">
                   No backend email service is connected yet. Copy your validated draft or open it in
-                  your email client once your real email is added to{' '}
-                  <span className="font-mono">src/data/profile.js</span>.
+                  your email client to send directly to{' '}
+                  <span className="font-mono">{profile.contact.email}</span>.
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   <button

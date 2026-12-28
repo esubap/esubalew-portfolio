@@ -6,8 +6,8 @@ export const education = {
   degree: 'Computer Science',
   level: 'Fourth-Year University Student',
   location: 'Ethiopia',
-  universityName: 'University Name (Editable Placeholder)',
-  isUniversityPlaceholder: true,
+  universityName: 'OBU',
+  isUniversityPlaceholder: false,
   summary:
     'Building a strong theoretical and practical foundation in computing — connecting core mathematics, systems thinking, and software engineering principles to real-world digital problem solving.',
   coursework: [

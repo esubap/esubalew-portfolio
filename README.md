@@ -37,7 +37,12 @@ npm run build    # Build production bundle in dist/
 npm run preview  # Preview production build
 ```
 
+## Live Demo
+
+- Production URL: [esubalew-portfolio-xi.vercel.app](https://esubalew-portfolio-xi.vercel.app)
+
 ## Contact
 
 - Email: `sesuba03@gmail.com`
 - GitHub: [github.com/esubap](https://github.com/esubap)
+- LinkedIn: [linkedin.com/in/esubap](https://linkedin.com/in/esubap)

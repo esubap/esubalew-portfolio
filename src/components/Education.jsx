@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { BookOpen, GraduationCap, MapPin, PencilLine } from 'lucide-react';
+import { BookOpen, Building2, GraduationCap, MapPin, PencilLine } from 'lucide-react';
 import { education } from '../data/education';
 import SectionHeading from './SectionHeading';
 
@@ -49,15 +49,24 @@ export default function Education() {
                 </span>
               </div>
 
-              <div className="mt-5 rounded-xl border border-dashed border-violet-500/35 bg-violet-500/8 p-4">
-                <div className="flex items-center gap-2 font-mono text-[11px] text-violet-600 dark:text-violet-300">
-                  <PencilLine className="h-3.5 w-3.5" />
-                  <span>{education.universityName}</span>
+              {education.isUniversityPlaceholder ? (
+                <div className="mt-5 rounded-xl border border-dashed border-violet-500/35 bg-violet-500/8 p-4">
+                  <div className="flex items-center gap-2 font-mono text-[11px] text-violet-600 dark:text-violet-300">
+                    <PencilLine className="h-3.5 w-3.5" />
+                    <span>{education.universityName}</span>
+                  </div>
+                  <p className="mt-1 text-xs leading-relaxed text-[var(--text-muted)]">
+                    Intentionally left editable — update <span className="font-mono">src/data/education.js</span> with your institution name before publishing.
+                  </p>
                 </div>
-                <p className="mt-1 text-xs leading-relaxed text-[var(--text-muted)]">
-                  Intentionally left editable — update <span className="font-mono">src/data/education.js</span> with your institution name before publishing.
-                </p>
-              </div>
+              ) : (
+                <div className="mt-4 flex flex-wrap items-center gap-3 text-sm text-[var(--text-primary)]">
+                  <span className="inline-flex items-center gap-2 rounded-lg border border-sky-400/30 bg-sky-500/10 px-3.5 py-2 font-mono text-xs font-semibold text-sky-600 dark:text-sky-300">
+                    <Building2 className="h-3.5 w-3.5" />
+                    {education.universityName}
+                  </span>
+                </div>
+              )}
 
               <p className="mt-6 text-sm leading-relaxed text-[var(--text-secondary)]">
                 {education.summary}
