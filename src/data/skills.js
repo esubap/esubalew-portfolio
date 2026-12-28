@@ -1,0 +1,97 @@
+/**
+ * EDITABLE TECHNICAL SKILLS
+ * Keep familiarity labels honest and reflective of your real academic and project experience.
+ */
+export const skillCategories = [
+  {
+    id: 'frontend',
+    title: 'Frontend Development',
+    shortTitle: 'Frontend',
+    icon: 'Layout',
+    accent: 'blue',
+    summary: 'Building responsive, accessible user interfaces and interactive web views.',
+    items: [
+      { name: 'HTML5', focus: 'Semantic markup & structure' },
+      { name: 'CSS3', focus: 'Responsive layouts & styling' },
+      { name: 'JavaScript', focus: 'Interactive client-side logic' },
+      { name: 'React', focus: 'Component-based UI development' },
+      { name: 'Tailwind CSS', focus: 'Utility-first interface design' },
+    ],
+  },
+  {
+    id: 'backend',
+    title: 'Backend Development',
+    shortTitle: 'Backend',
+    icon: 'Server',
+    accent: 'purple',
+    summary: 'Exploring server-side logic, application structure, and client-server communication.',
+    items: [
+      { name: 'Python', focus: 'Scripting & backend foundations' },
+      { name: 'PHP', focus: 'Server-side web development' },
+      { name: 'Node.js', focus: 'JavaScript runtime & tooling' },
+      { name: 'Client-Server Flow', focus: 'Request/response architecture' },
+    ],
+  },
+  {
+    id: 'languages',
+    title: 'Programming Languages',
+    shortTitle: 'Languages',
+    icon: 'Code2',
+    accent: 'cyan',
+    summary: 'Core languages studied across coursework, labs, and software development practice.',
+    items: [
+      { name: 'Python', focus: 'Problem-solving & scripting' },
+      { name: 'Java', focus: 'Object-oriented programming' },
+      { name: 'C', focus: 'Low-level & systems concepts' },
+      { name: 'C++', focus: 'Algorithms & structured coding' },
+      { name: 'PHP', focus: 'Dynamic web applications' },
+      { name: 'JavaScript', focus: 'Modern web development' },
+    ],
+  },
+  {
+    id: 'database',
+    title: 'Database Management',
+    shortTitle: 'Databases',
+    icon: 'Database',
+    accent: 'violet',
+    summary: 'Designing structured tables, writing queries, and studying relational data integrity.',
+    items: [
+      { name: 'PostgreSQL', focus: 'Relational database engine' },
+      { name: 'SQL', focus: 'Queries, joins & schema design' },
+      { name: 'Relational Modeling', focus: 'ER diagrams & normalization' },
+    ],
+  },
+  {
+    id: 'tools',
+    title: 'Developer Tools',
+    shortTitle: 'Tools',
+    icon: 'Wrench',
+    accent: 'sky',
+    summary: 'Everyday environment and workflow tools used to write, version, and compile software.',
+    items: [
+      { name: 'Visual Studio Code', focus: 'Primary code editor' },
+      { name: 'Git', focus: 'Version control workflow' },
+      { name: 'GitHub', focus: 'Code hosting & collaboration' },
+      { name: 'Node.js', focus: 'Package management & dev server' },
+      { name: 'MSYS2', focus: 'Windows C/C++ build toolchain' },
+    ],
+  },
+  {
+    id: 'fundamentals',
+    title: 'Computer Science Fundamentals',
+    shortTitle: 'CS Core',
+    icon: 'Cpu',
+    accent: 'indigo',
+    summary: 'Academic foundations guiding how I reason about performance, security, and architecture.',
+    items: [
+      { name: 'Data Structures & Algorithms', focus: 'Coursework foundation' },
+      { name: 'Database Management Systems', focus: 'Coursework foundation' },
+      { name: 'Computer Networks', focus: 'Protocols & communication' },
+      { name: 'Computer Graphics', focus: 'Visual computing fundamentals' },
+      { name: 'Compiler Design', focus: 'Language translation phases' },
+      { name: 'Embedded Systems', focus: 'Hardware-software concepts' },
+      { name: 'Cryptography', focus: 'Security & encryption principles' },
+      { name: 'Software Engineering', focus: 'Design, modeling & lifecycle' },
+    ],
+  },
+];

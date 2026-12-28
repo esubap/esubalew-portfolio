@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="papiGrad" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#060b16" stroke="url(#papiGrad)" stroke-width="2.5" />
+  <path d="M22 44V20h11.5c5.2 0 8.5 2.9 8.5 7.4 0 4.6-3.3 7.5-8.5 7.5H27.5V44H22Zm5.5-13.9h5.4c2.4 0 3.7-1.1 3.7-2.7 0-1.6-1.3-2.6-3.7-2.6h-5.4v5.3Z" fill="url(#papiGrad)" />
+  <circle cx="44" cy="43" r="3" fill="#38bdf8" />
+</svg>

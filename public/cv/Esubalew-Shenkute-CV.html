@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Esubalew Shenkute (Papi) — CV Template</title>
+    <style>
+      :root {
+        --ink: #0f172a;
+        --muted: #475569;
+        --accent: #2563eb;
+        --border: #e2e8f0;
+        --surface: #f8fafc;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: 'Segoe UI', Inter, system-ui, -apple-system, sans-serif;
+        color: var(--ink);
+        background: #eef2f7;
+        margin: 0;
+        padding: 32px 16px;
+        line-height: 1.55;
+      }
+      .page {
+        max-width: 820px;
+        margin: 0 auto;
+        background: #ffffff;
+        padding: 44px 48px;
+        border-radius: 12px;
+        box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+      }
+      .banner {
+        font-size: 12px;
+        color: #1e40af;
+        background: #eff6ff;
+        border: 1px solid #bfdbfe;
+        padding: 8px 14px;
+        border-radius: 8px;
+        margin-bottom: 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+      .print-btn {
+        background: #2563eb;
+        color: #fff;
+        border: 0;
+        padding: 6px 14px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 12px;
+      }
+      header {
+        border-bottom: 2px solid var(--ink);
+        padding-bottom: 18px;
+        margin-bottom: 24px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 30px;
+        letter-spacing: -0.02em;
+      }
+      .subtitle {
+        margin: 6px 0 10px;
+        color: var(--accent);
+        font-weight: 600;
+        font-size: 14px;
+      }
+      .contact {
+        font-size: 13px;
+        color: var(--muted);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+      }
+      section {
+        margin-bottom: 22px;
+      }
+      h2 {
+        font-size: 13px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin: 0 0 10px;
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 4px;
+      }
+      p {
+        margin: 0 0 8px;
+        font-size: 14px;
+      }
+      ul {
+        margin: 6px 0 0;
+        padding-left: 18px;
+        font-size: 14px;
+      }
+      li {
+        margin-bottom: 4px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px 24px;
+        font-size: 13.5px;
+      }
+      .label {
+        font-weight: 600;
+        color: var(--ink);
+      }
+      .item-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        font-weight: 600;
+        font-size: 14.5px;
+      }
+      .item-meta {
+        font-size: 12.5px;
+        color: var(--muted);
+        font-weight: 500;
+      }
+      @media print {
+        body {
+          background: #fff;
+          padding: 0;
+        }
+        .page {
+          box-shadow: none;
+          border-radius: 0;
+          padding: 20px 28px;
+        }
+        .banner {
+          display: none;
+        }
+      }
+      @media (max-width: 640px) {
+        .page {
+          padding: 28px 20px;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <div class="banner">
+        <span>Editable CV template — update your university name, email, GitHub, and LinkedIn before sharing.</span>
+        <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+      </div>
+
+      <header>
+        <h1>Esubalew Shenkute <span style="font-weight: 400; color: #64748b; font-size: 20px">("Papi")</span></h1>
+        <div class="subtitle">Software Developer &nbsp;|&nbsp; Computer Science Student &nbsp;|&nbsp; Aspiring Full-Stack Developer</div>
+        <div class="contact">
+          <span>Location: Ethiopia</span>
+          <span>Email: sesuba03@gmail.com</span>
+          <span>GitHub: github.com/esubap</span>
+          <span>LinkedIn: linkedin.com/in/your-username</span>
+        </div>
+      </header>
+
+      <section>
+        <h2>Profile Statement</h2>
+        <p>
+          I am Esubalew Shenkute, a Computer Science student passionate about software development, problem-solving,
+          and transforming ideas into practical digital solutions. I believe in learning by building and continuously
+          improving through technology.
+        </p>
+      </section>
+
+      <section>
+        <h2>Education</h2>
+        <div class="item-head">
+          <span>Computer Science — Fourth-Year University Student</span>
+          <span class="item-meta">Ethiopia</span>
+        </div>
+        <p style="color: #475569; margin-top: 2px">University: [Add your university name here]</p>
+        <p style="margin-top: 6px; font-size: 13.5px">
+          <span class="label">Relevant Coursework:</span>
+          Data Structures &amp; Algorithms, Database Management Systems, Computer Networks, Computer Graphics,
+          Compiler Design, Embedded Systems, Cryptography, Software Engineering.
+        </p>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="grid">
+          <div><span class="label">Frontend:</span> HTML5, CSS3, JavaScript, React, Tailwind CSS</div>
+          <div><span class="label">Backend &amp; Languages:</span> Python, PHP, Java, C, C++</div>
+          <div><span class="label">Database:</span> PostgreSQL, SQL</div>
+          <div><span class="label">Tools:</span> VS Code, Git, GitHub, Node.js, MSYS2</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Featured University Project</h2>
+        <div class="item-head">
+          <span>House Rental Management System</span>
+          <span class="item-meta">University Software Engineering Project</span>
+        </div>
+        <p style="margin-top: 4px">
+          Web-based property rental management platform concept designed to connect Admin, House Owners, Brokers,
+          and Tenants — simplifying property listings, searching, rental requests, and organized payment records
+          (exploring owner listing and tenant rental payment scenarios).
+        </p>
+        <ul>
+          <li>Defined workflows and responsibilities for Admin, House Owner, Broker, and Tenant roles.</li>
+          <li>Designed objectives around listing organization, search/filter discovery, and structured rental tracking.</li>
+          <li>Repository: https://github.com/esubap/chiro-house-rental-management-system-demo</li>
+          <li>My specific contributions: [Update with your exact team responsibilities]</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Personal Project</h2>
+        <div class="item-head">
+          <span>Personal Developer Portfolio</span>
+          <span class="item-meta">React • Vite • Tailwind CSS • Framer Motion</span>
+        </div>
+        <p style="margin-top: 4px">
+          Responsive dark/light portfolio showcasing technical skills, academic coursework, development journey,
+          and an interactive conceptual preview of the House Rental Management System.
+        </p>
+      </section>
+
+      <section>
+        <h2>Areas of Interest</h2>
+        <p>
+          Full-Stack Web Development, Software Engineering, Frontend &amp; Backend Development, Database Systems,
+          Cybersecurity &amp; Cryptography, Artificial Intelligence &amp; Emerging Technologies.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
